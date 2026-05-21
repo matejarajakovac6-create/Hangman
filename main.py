@@ -2,11 +2,7 @@
 import os
 import random
 import time
-"""
-Die Aufgabenstellung findet sich im ReadMe. Viel Spaß!
-"""
 
-#---------Starte hier mit dem Code-------------
 
 def wortLaden():
     leeren_funktion()
@@ -16,11 +12,11 @@ def wortLaden():
         random_line = random.choice(lines)
         wort = random_line.split()
         ratewort = random.choice(wort)
-        länge_wort = len(ratewort) #Die Länge des Wortes, also eine Zahl!
+        länge_wort = len(ratewort)
         return (ratewort, länge_wort)   
 
 def baueSpielfeld(länge_wort):   
-    spielfeld = [] #Eine Liste, die unser Spielfeld darstellt
+    spielfeld = [] 
 
     for i in range(länge_wort):
         spielfeld.append('_')
